@@ -1,0 +1,9 @@
+/* App.css — intentionally minimal; all design tokens live in index.css */
+.font-display {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+/* Spin utility for loading spinner in App.jsx */
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
