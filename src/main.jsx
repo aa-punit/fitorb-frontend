@@ -6,7 +6,8 @@ import App from './App.jsx'
 import { AuthProvider } from './context/AuthContext'
 import axios from 'axios'
 
-axios.defaults.baseURL = 'http://localhost:5000';
+// axios.defaults.baseURL = 'http://localhost:5000';
+axios.defaults.baseURL = 'https://fitorb-backend.vercel.app/';
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
